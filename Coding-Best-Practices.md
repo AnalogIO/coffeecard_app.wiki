@@ -1,0 +1,1 @@
+We adhere to the following guidelines while developing the Flutter app
